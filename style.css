@@ -71,6 +71,7 @@ img {
 
 .film-title {
     margin: 0;
+    font-size: 1.2em;
 }
 
 .film-synopsis,
@@ -180,4 +181,8 @@ img.oeg.oeg-behind {
 .side-stack.two-up {
     display: flex;
     gap: 12px;
+}
+
+.side-stack .film-synopsis {
+    margin: -0.4em 0 2em;
 }
